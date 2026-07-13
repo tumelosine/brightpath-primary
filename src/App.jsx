@@ -3,7 +3,7 @@ function App() {
     <div className="min-h-screen flex items-center justify-center bg-slate-100">
       <div className="rounded-2xl bg-white p-10 shadow-xl">
         <h1 className="text-5xl font-bold text-blue-600">
-          BrightPath Primary 🎓
+          BrightPath Primary Lessons 🎓
         </h1>
 
         <p className="mt-4 text-slate-600">
